@@ -6,4 +6,5 @@ const btn = document.getElementById("incrementBtn");
 btn.addEventListener('click', () => {
 	count++;
 	counter.textContent = count;
+	alert(count);
 })
